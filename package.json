@@ -1,0 +1,39 @@
+{
+  "name": "fear-dev-pack",
+  "displayName": "Fear Dev Pack",
+  "publisher": "fear",
+  "description": "Fear tarafından hazırlanmış geliştirme eklenti paketi.",
+  "version": "1.0.3",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "icon": "icon.png",
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "usernamehw.errorlens",
+    "PKief.material-icon-theme",
+    "formulahendry.auto-rename-tag",
+    "ritwickdey.LiveServer",
+    "ms-python.python",
+    "MS-CEINTL.vscode-language-pack-tr",
+    "muhammadriaz.chatgpt",
+    "christian-kohler.path-intellisense",
+    "formulahendry.auto-close-tag",
+    "aaron-bond.better-comments",
+    "steoates.autoimport",
+    "GitHub.github-vscode-theme",
+    "ecmel.vscode-html-css",
+    "dsznajder.es7-react-js-snippets",
+    "xabikos.ReactSnippets",
+    "bradlc.vscode-tailwindcss",
+    "xabikos.JavaScriptSnippets",
+    "WallabyJs.quokka-vscode",
+    "eamodio.gitlens",
+    "donjayamanne.githistory",
+    "mhutchie.git-graph"
+  ]
+}
